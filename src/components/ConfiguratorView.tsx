@@ -682,6 +682,7 @@ export function ConfiguratorView() {
               {pickerProducts.map(({ product, bestOffer, compatible, issues }) => (
                 <div
                   key={product.id}
+                  data-testid={`picker-item-${product.id}`}
                   className="flex flex-col gap-3 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-page)] p-3.5 sm:flex-row sm:items-center sm:justify-between"
                 >
                   <div>
